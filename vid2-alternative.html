@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free alternative to ElevenLabs | Buildnodeai</title>
+  <meta name="description" content="Make natural voiceovers on your own computer with Chatterbox and Python. Copy requirements.txt and main.py and run it.">
+  <meta name="theme-color" content="#131514">
+  <meta property="og:title" content="Free alternative to ElevenLabs">
+  <meta property="og:description" content="Make natural voiceovers on your own computer with Chatterbox and Python. Copy requirements.txt and main.py and run it.">
+  <link rel="icon" type="image/png" href="logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body class="docs-page">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8ZM10 15V9l5.2 3L10 15Z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17" cy="7" r="1.2" fill="currentColor"/></symbol>
+    <symbol id="i-docs" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 3.5h8l4.5 4.5v12.5H6Z"/><path d="M14 3.5V8h4.5M9 12.5h6.5M9 16h4.5"/></g></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m7 10 5 5 5-5"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 5v14m-6-6 6 6 6-6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  </svg>
+
+  <header class="bar" id="bar">
+    <div class="wide">
+      <a class="brand" href="index.html"><img src="logo.png" alt="" width="46" height="46">Buildnodeai</a>
+      <nav id="menu" aria-label="Main">
+        <div class="drop">
+          <a href="index.html#documents" aria-current="page">Documents<span class="count-docs" data-total></span><svg><use href="#i-more"/></svg></a>
+          <!-- Filled from the DOCUMENTS list in script.js -->
+          <div class="sheet" data-sheet></div>
+        </div>
+        <a href="index.html#work">Our work</a>
+        <a href="index.html#agent">AI agents</a>
+        <a href="index.html#about">About</a>
+        <span class="mark" aria-hidden="true"></span>
+        <div class="menu-end">
+          <a class="btn main" data-link="youtube" href="https://www.youtube.com/@buildnodeai"><svg><use href="#i-youtube"/></svg>YouTube</a>
+          <a class="btn ig" data-link="instagram" href="https://www.instagram.com/buildnodeai"><svg><use href="#i-instagram"/></svg>Instagram</a>
+        </div>
+      </nav>
+      <div class="bar-end">
+        <a class="icon" data-link="instagram" href="https://www.instagram.com/buildnodeai" aria-label="Instagram"><svg><use href="#i-instagram"/></svg></a>
+        <a class="btn subscribe" data-link="youtube" href="https://www.youtube.com/@buildnodeai">Subscribe</a>
+        <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="docs-grid four">
+    <aside>
+      <nav aria-label="Steps" id="toc">
+        <a href="#overview">1. Overview</a>
+        <a href="#venv">2. Virtual environment</a>
+        <a href="#requirements">3. requirements.txt</a>
+        <a href="#main-py">4. main.py</a>
+      </nav>
+    </aside>
+    <article id="top">
+      <p class="back"><a href="index.html#documents">All documents</a></p>
+      <h1>Free alternative to ElevenLabs</h1>
+      <p class="lead">Make a natural voiceover for your videos on your own computer, in your own voice, with two files you can copy.</p>
+
+      <section id="overview">
+        <h2>1. Overview</h2>
+        <p>The voice comes from <a href="https://github.com/resemble-ai/chatterbox" target="_blank" rel="noopener">Chatterbox</a>, an open-source text-to-speech model. It runs on your computer, so there is no account, no monthly limit and nothing to pay. ElevenLabs limits its free plan to 10,000 credits a month, and a commercial licence starts with its paid plans (checked January 2027).</p>
+        <p>You write your script as a list of lines. For each line, <code>main.py</code> does this:</p>
+        <ul>
+          <li>Records three takes and keeps the one closest to your speaking pace.</li>
+          <li>Cuts the silence, then adds a natural pause after the line.</li>
+          <li>Joins the lines, cleans up the sound and sets the volume.</li>
+        </ul>
+        <p>You get one finished file, <code>video1/narration.wav</code>, ready for your video editor.</p>
+        <p>Good to know before you start:</p>
+        <ul>
+          <li>It works without a graphics card, but an NVIDIA card is much faster.</li>
+          <li>On a Mac, you need one with an Apple chip (M1 or newer).</li>
+          <li>This model speaks English.</li>
+          <li>Chatterbox adds a watermark you can't hear, which marks the audio as AI generated.</li>
+        </ul>
+      </section>
+
+      <section id="venv">
+        <h2>2. Create a virtual environment</h2>
+        <p>A virtual environment keeps the packages for this project away from everything else on your computer. Use <a href="https://www.python.org/downloads/" target="_blank" rel="noopener">Python 3.11</a>, the version Chatterbox is tested with.</p>
+        <p>First install ffmpeg. The script uses it to adjust the speaking pace.</p>
+        <div class="code" data-lang="sh"><div class="editor-top"><span>Windows</span><button type="button" class="copy">Copy</button></div><pre tabindex="0"><code>winget install -e --id Gyan.FFmpeg</code></pre></div>
+        <div class="code" data-lang="sh"><div class="editor-top"><span>Mac (with Homebrew)</span><button type="button" class="copy">Copy</button></div><pre tabindex="0"><code>brew install ffmpeg</code></pre></div>
+        <p>On Linux, install <code>ffmpeg</code> with your package manager.</p>
+        <p>Close the terminal and open a new one, so it can find ffmpeg. Then make a folder and the environment inside it.</p>
+        <div class="code" data-lang="sh"><div class="editor-top"><span>Windows, in Command Prompt</span><button type="button" class="copy">Copy</button></div><pre tabindex="0"><code>mkdir voiceover
+cd voiceover
+py -3.11 -m venv .venv
+.venv\Scripts\activate</code></pre></div>
+        <div class="code" data-lang="sh"><div class="editor-top"><span>Mac and Linux</span><button type="button" class="copy">Copy</button></div><pre tabindex="0"><code>mkdir voiceover
+cd voiceover
+python3.11 -m venv .venv
+source .venv/bin/activate</code></pre></div>
+        <p>You should now see <code>(.venv)</code> at the start of the line. Run the <code>activate</code> line again each time you open a new terminal.</p>
+      </section>
+
+      <section id="requirements">
+        <h2>3. requirements.txt</h2>
+        <p>Make a file called <code>requirements.txt</code> in the <code>voiceover</code> folder and paste this in.</p>
+        <div class="code file" data-lang="text-file"><div class="editor-top"><span>requirements.txt</span><button type="button" class="copy">Copy all</button></div><pre tabindex="0"><code>chatterbox-tts==0.1.7
+pyloudnorm==0.2.0
+setuptools&lt;81</code></pre></div>
+        <p>Keep the <code>setuptools</code> line. Newer versions of it removed a part that Chatterbox still needs, and the script stops with an error without it.</p>
+        <p><b>Only if you have an NVIDIA card on Windows,</b> run this first. Otherwise you get the version that doesn't use the card.</p>
+        <div class="code" data-lang="sh"><div class="editor-top"><span>Windows with an NVIDIA card</span><button type="button" class="copy">Copy</button></div><pre tabindex="0"><code>pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu124</code></pre></div>
+        <p>Then install everything. It is a large download, so give it a few minutes.</p>
+        <div class="code" data-lang="sh"><div class="editor-top"><span>Terminal</span><button type="button" class="copy">Copy</button></div><pre tabindex="0"><code>pip install -r requirements.txt</code></pre></div>
+      </section>
+
+      <section id="main-py">
+        <h2>4. main.py</h2>
+        <p>Make a file called <code>main.py</code> in the same folder. The button copies the whole file.</p>
+        <div class="code file tall" data-lang="py"><div class="editor-top"><span>main.py</span><button type="button" class="copy">Copy all</button></div><pre tabindex="0"><code>"""
+Natural, confident YouTube-style narration with Chatterbox TTS.
+
+Run:  python main.py
+Result:  video1/narration.wav   (one file, the full voiceover)
+
+Keep my_voice.wav (and optional breath.wav) next to this file.
+Install extras (recommended):  pip install pyloudnorm
+"""
+
+import random
+import shutil
+import subprocess
+import tempfile
+from pathlib import Path
+
+import torch
+import torchaudio as ta
+import torchaudio.functional as F
+from chatterbox.tts import ChatterboxTTS
+
+# For your next video, change this to "video2" and replace SCRIPT below.
+PROJECT_NAME = "video1"
+
+# ----------------------------------------------------------------------------
+# SCRIPT: (text, emotion, cfg_weight, pause after in seconds)
+#   emotion 0.45-0.60 = confident, natural talking. Above 0.70 sounds acted.
+#   cfg     0.30-0.40 = relaxed, clear explaining pace. Lower = slower.
+#
+# Write numbers as words ("two to three thousand dollars"), not "$2,000-$3,000".
+# ----------------------------------------------------------------------------
+SCRIPT = [
+    # Hook: curious and engaging, not shouted.
+    ("What if I told you that you could build an AI agent that can automate "
+     "almost any task inside an application, and actually sell it to businesses?",
+     0.50, 0.30, 0.65),
+
+    # Short set-up, then a beat.
+    ("Think about an app like Amazon.",
+     0.48, 0.30, 0.40),
+
+    # Example: calm, "picture this" explaining voice.
+    ("Imagine just telling it what you're looking for, and instead of manually searching, "
+     "comparing products, and adding them to your cart, the agent handles all of that for you.",
+     0.45, 0.30, 0.60),
+
+    # The value: steady and helpful.
+    ("You can build these kinds of custom agents for businesses, designed specifically "
+     "around their applications and workflows, entirely with Claude.",
+     0.47, 0.30, 0.50),
+
+    # Payoff: a touch more energy, still grounded.
+    ("And projects like these can potentially bring in "
+     "two to three thousand dollars per client.",
+     0.50, 0.30, 0.00),
+]
+
+# ----------------------------- SETTINGS -------------------------------------
+# Speaking pace in words per minute. Lower = slower.
+# 140 = relaxed, 150 = clear explainer pace, 165 = energetic.
+TARGET_WPM = 150
+
+TAKES_PER_LINE = 3          # tried in memory only; the best-paced one is kept
+SEED = 7                    # same seed = same result when you run again on this machine
+TEMPERATURE = 0.7           # a bit below default for a steadier, consistent delivery
+
+TARGET_LUFS = -16.0
+OUT_SR = 48000
+ROOM_TONE_DB = -62
+PAUSE_JITTER = (0.90, 1.15) # slightly uneven pauses feel human
+EDGE_KEEP_MS = 60
+FADE_MS = 10
+
+# Optional breath.wav (~0.3 s inhale). Line numbers start at 1.
+BREATH_BEFORE = {2, 4}
+BREATH_DB = -22
+# -----------------------------------------------------------------------------
+
+
+def trim_silence(wav, sr, thresh_db=-45.0, keep_ms=EDGE_KEEP_MS):
+    peak = wav.abs().max().clamp(min=1e-6)
+    idx = torch.nonzero(wav.abs().max(dim=0).values &gt; peak * 10 ** (thresh_db / 20))
+    if idx.numel() == 0:
+        return wav
+    keep = int(sr * keep_ms / 1000)
+    return wav[:, max(int(idx[0]) - keep, 0): min(int(idx[-1]) + keep, wav.shape[1])]
+
+
+def fade_edges(wav, sr, ms=FADE_MS):
+    n = min(int(sr * ms / 1000), wav.shape[1] // 2)
+    if n &lt; 2:
+        return wav
+    ramp = torch.linspace(0, 1, n)
+    wav = wav.clone()
+    wav[:, :n] *= ramp
+    wav[:, -n:] *= ramp.flip(0)
+    return wav
+
+
+def words_per_minute(text, wav, sr):
+    return len(text.split()) / (wav.shape[1] / sr / 60)
+
+
+def set_pace(wav, sr, wpm):
+    """Gently slow down or speed up a line without changing the voice's pitch."""
+    if TARGET_WPM * 0.90 &lt;= wpm &lt;= TARGET_WPM * 1.06:
+        return wav
+    tempo = min(max(TARGET_WPM / wpm, 0.80), 1.10)   # bigger changes sound processed
+    with tempfile.TemporaryDirectory() as tmp:
+        src, dst = str(Path(tmp) / "in.wav"), str(Path(tmp) / "out.wav")
+        ta.save(src, wav, sr)
+        subprocess.run(
+            ["ffmpeg", "-y", "-loglevel", "error", "-i", src,
+             "-filter:a", f"atempo={tempo:.3f}", dst],
+            check=True,
+        )
+        out, _ = ta.load(dst)
+    print(f"  pace {wpm:.0f} -&gt; {wpm * tempo:.0f} words per minute")
+    return out
+
+
+def gentle_polish(audio, sr):
+    audio = audio - audio.mean()
+    audio = F.highpass_biquad(audio, sr, cutoff_freq=70.0)
+    audio = F.equalizer_biquad(audio, sr, center_freq=160.0, gain=1.0, Q=0.8)    # a little body
+    audio = F.equalizer_biquad(audio, sr, center_freq=3000.0, gain=1.2, Q=0.9)   # a little clarity
+    # very light compression, only tames the loudest peaks
+    env = F.lowpass_biquad(audio.abs(), sr, cutoff_freq=25.0).clamp(min=1e-6)
+    over = (20 * torch.log10(env) + 20.0).clamp(min=0)     # threshold -20 dB
+    return audio * 10 ** ((-over * (1 - 1 / 2.0)) / 20)    # ratio 2:1
+
+
+def normalize_loudness(audio, sr, target_lufs):
+    try:
+        import pyloudnorm as pyln
+        loudness = pyln.Meter(sr).integrated_loudness(audio.squeeze(0).numpy())
+        gain_db = target_lufs - loudness
+        print(f"Loudness {loudness:.1f} LUFS -&gt; {target_lufs} LUFS")
+    except ImportError:
+        rms = audio.pow(2).mean().sqrt().clamp(min=1e-6)
+        gain_db = target_lufs - (20 * torch.log10(rms).item() - 0.7)
+        print("pyloudnorm not installed, using RMS leveling (pip install pyloudnorm)")
+    audio = audio * 10 ** (gain_db / 20)
+    peak = audio.abs().max()
+    return audio * (0.89 / peak) if peak &gt; 0.89 else audio
+
+
+def main():
+    device = "cuda" if torch.cuda.is_available() else "cpu"
+    print(f"Loading model on {device}...")
+    model = ChatterboxTTS.from_pretrained(device=device)
+    sr = model.sr
+
+    folder = Path(__file__).parent
+    project = folder / PROJECT_NAME
+    project.mkdir(exist_ok=True)
+
+    voice = folder / "my_voice.wav"
+    if voice.exists():
+        print("Using your voice sample.")
+        model.prepare_conditionals(str(voice))   # once, so every line is the same speaker
+    else:
+        print("No my_voice.wav found, using the default voice (less realistic).")
+
+    breath = None
+    breath_file = folder / "breath.wav"
+    if breath_file.exists():
+        breath, bsr = ta.load(str(breath_file))
+        breath = F.resample(breath.mean(0, keepdim=True), bsr, sr) * 10 ** (BREATH_DB / 20)
+
+    can_set_pace = shutil.which("ffmpeg") is not None
+    if not can_set_pace:
+        print("WARNING: ffmpeg not found, so the pace can't be adjusted. Install ffmpeg.")
+
+    rng = random.Random(SEED)
+    parts = []
+
+    for line_no, (text, emotion, cfg, pause) in enumerate(SCRIPT, start=1):
+        print(f"Line {line_no} of {len(SCRIPT)}: {text}")
+        takes = []
+        for t in range(1, TAKES_PER_LINE + 1):
+            seed = SEED * 1000 + line_no * 100 + t
+            torch.manual_seed(seed)
+            if device == "cuda":
+                torch.cuda.manual_seed_all(seed)
+            wav = model.generate(
+                text,
+                exaggeration=emotion,
+                cfg_weight=cfg,
+                temperature=TEMPERATURE,
+            ).cpu()
+            if wav.dim() == 1:
+                wav = wav.unsqueeze(0)
+            takes.append(trim_silence(wav, sr))
+
+        # The take closest to the target pace wins (this also skips cut-off or rambling ones).
+        best = min(takes, key=lambda w: abs(words_per_minute(text, w, sr) - TARGET_WPM))
+        if can_set_pace:
+            best = set_pace(best, sr, words_per_minute(text, best, sr))
+        clip = fade_edges(best, sr)
+        if breath is not None and line_no in BREATH_BEFORE:
+            parts.append(breath)
+            parts.append(torch.zeros(1, int(0.05 * sr)))
+        parts.append(clip)
+        parts.append(torch.zeros(1, int(pause * rng.uniform(*PAUSE_JITTER) * sr)))
+
+    audio = gentle_polish(torch.cat(parts, dim=1), sr)
+
+    noise = F.lowpass_biquad(torch.randn_like(audio), sr, cutoff_freq=4000.0)
+    audio = audio + noise / noise.abs().max() * 10 ** (ROOM_TONE_DB / 20) * 3
+
+    if OUT_SR != sr:
+        audio = F.resample(audio, sr, OUT_SR)
+    audio = normalize_loudness(audio, OUT_SR, TARGET_LUFS)
+
+    output = project / "narration.wav"
+    ta.save(str(output), audio, OUT_SR, encoding="PCM_S", bits_per_sample=24)
+    print(f"Done! {audio.shape[1] / OUT_SR:.1f}s: {output}")
+
+
+if __name__ == "__main__":
+    main()</code></pre></div>
+        <h3>Add your voice</h3>
+        <p>Record about 10 seconds of clear speech in a quiet room and save it as <code>my_voice.wav</code> next to <code>main.py</code>. Only use your own voice, or one you have permission to use. Without this file you get the default voice.</p>
+        <h3>Run it</h3>
+        <div class="code" data-lang="sh"><div class="editor-top"><span>Terminal</span><button type="button" class="copy">Copy</button></div><pre tabindex="0"><code>python main.py</code></pre></div>
+        <p>The first run also downloads the voice model, so it takes longer. When it's done, open <code>video1/narration.wav</code>.</p>
+        <h3>Make it yours</h3>
+        <ul>
+          <li><code>SCRIPT</code> holds the words. Replace the lines with your own, and write numbers as words.</li>
+          <li><code>PROJECT_NAME</code> is the folder for the result. Change it for each video, or the old file is replaced.</li>
+          <li><code>TARGET_WPM</code> is the speaking pace. 140 is relaxed and 165 is energetic.</li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <div class="wide">
+      <p>© <span id="year">2027</span> Buildnodeai</p>
+      <p>Made with plain HTML, CSS and JavaScript. No framework.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
