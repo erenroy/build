@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Buildnodeai | Apps, AI agents and automations</title>
+  <meta name="description" content="Buildnodeai builds apps, AI agents and automations, and shows you how on YouTube. Every video comes with a written document.">
+  <meta name="theme-color" content="#131514">
+  <meta property="og:title" content="Buildnodeai | Apps, AI agents and automations">
+  <meta property="og:description" content="Buildnodeai builds apps, AI agents and automations, and shows you how on YouTube. Every video comes with a written document.">
+  <link rel="icon" type="image/png" href="logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8ZM10 15V9l5.2 3L10 15Z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17" cy="7" r="1.2" fill="currentColor"/></symbol>
+    <symbol id="i-docs" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 3.5h8l4.5 4.5v12.5H6Z"/><path d="M14 3.5V8h4.5M9 12.5h6.5M9 16h4.5"/></g></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m7 10 5 5 5-5"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 5v14m-6-6 6 6 6-6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  </svg>
+
+  <header class="bar" id="bar">
+    <div class="wide">
+      <a class="brand" href="#top"><img src="logo.png" alt="" width="46" height="46">Buildnodeai</a>
+      <nav id="menu" aria-label="Main">
+        <div class="drop">
+          <a href="#documents">Documents<span class="count-docs" data-total></span><svg><use href="#i-more"/></svg></a>
+          <!-- Filled from the DOCUMENTS list in script.js -->
+          <div class="sheet" data-sheet></div>
+        </div>
+        <a href="#work">Our work</a>
+        <a href="#agent">AI agents</a>
+        <a href="#about">About</a>
+        <span class="mark" aria-hidden="true"></span>
+        <div class="menu-end">
+          <a class="btn main" data-link="youtube" href="https://www.youtube.com/@buildnodeai"><svg><use href="#i-youtube"/></svg>YouTube</a>
+          <a class="btn ig" data-link="instagram" href="https://www.instagram.com/buildnodeai"><svg><use href="#i-instagram"/></svg>Instagram</a>
+        </div>
+      </nav>
+      <div class="bar-end">
+        <a class="icon" data-link="instagram" href="https://www.instagram.com/buildnodeai" aria-label="Instagram"><svg><use href="#i-instagram"/></svg></a>
+        <a class="btn subscribe" data-link="youtube" href="https://www.youtube.com/@buildnodeai">Subscribe</a>
+        <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wide" id="top">
+      <h1>We build apps, AI&nbsp;agents and automations, and show you how on YouTube.</h1>
+      <div class="hero-row">
+        <div>
+          <p class="lead">Every video follows one real project. If you'd rather read than pause and rewind, each one also has a written document with the steps in order.</p>
+          <div class="buttons">
+            <a class="btn main" data-link="youtube" href="https://www.youtube.com/@buildnodeai"><svg><use href="#i-youtube"/></svg>Visit my YouTube</a>
+            <a class="btn ig" data-link="instagram" href="https://www.instagram.com/buildnodeai"><svg><use href="#i-instagram"/></svg>Visit Instagram</a>
+            <a class="btn" href="docs.html"><svg><use href="#i-docs"/></svg>Read docs</a>
+            <a class="btn" href="#work"><svg><use href="#i-down"/></svg>Our work</a>
+          </div>
+        </div>
+        <p class="count"><b>80+</b><span>projects built so far,<br>personal and business</span></p>
+      </div>
+    </section>
+
+    <section class="wide" id="documents">
+      <div class="head">
+        <h2>Documents</h2>
+        <p>One for each video, plus projects and guides you can follow on your own.</p>
+      </div>
+      <!-- The rows come from the DOCUMENTS list at the top of script.js -->
+      <table class="docs-table">
+        <thead><tr><th>Document</th><th>Video</th><th>Uses</th><th><span class="hide">Open</span></th></tr></thead>
+        <tbody data-documents></tbody>
+      </table>
+      <noscript><p><a href="docs.html">Open the docs</a></p></noscript>
+    </section>
+
+    <section class="wide" id="work">
+      <h2>Our work</h2>
+      <div class="film">
+        <a class="frame" href="https://www.youtube.com/watch?v=Ga6C_y2FSvo" target="_blank" rel="noopener" aria-label="Watch the video on YouTube">
+          <img id="thumb" src="https://i.ytimg.com/vi/Ga6C_y2FSvo/maxresdefault.jpg" data-backup="https://i.ytimg.com/vi/Ga6C_y2FSvo/hqdefault.jpg" alt="" width="1280" height="720">
+          <i class="play"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.2v13.6L19 12Z"/></svg></i>
+        </a>
+        <div>
+          <h3><a href="https://www.youtube.com/watch?v=Ga6C_y2FSvo" target="_blank" rel="noopener">I Built an AI Agent With Claude — And Sold It for $3,000</a></h3>
+          <p>An agent that lives inside an online shop. Ask it for the cheapest laptops with an M4 chip, tell it to add the second one to your cart, and it does. The video shows a demo, because the version I sold belongs to the client.</p>
+          <ul class="chapters">
+            <li><a href="https://www.youtube.com/watch?v=Ga6C_y2FSvo&amp;t=58s" target="_blank" rel="noopener"><span>0:58</span>Choosing what to automate</a></li>
+            <li><a href="https://www.youtube.com/watch?v=Ga6C_y2FSvo&amp;t=80s" target="_blank" rel="noopener"><span>1:20</span>Building the agent with Claude</a></li>
+            <li><a href="https://www.youtube.com/watch?v=Ga6C_y2FSvo&amp;t=233s" target="_blank" rel="noopener"><span>3:53</span>The finished demo</a></li>
+            <li><a href="https://www.youtube.com/watch?v=Ga6C_y2FSvo&amp;t=301s" target="_blank" rel="noopener"><span>5:01</span>Selling agents to businesses</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- A small agent: pick a question and see which tools it uses -->
+    <section class="band" id="agent">
+      <div class="wide agent">
+        <div class="text">
+          <h2>What an agent does with your question</h2>
+          <p>A chatbot only answers. An agent can also look things up and do things, using tools you give it. This one works for a small shop and has two tools.</p>
+          <div class="asks" id="asks">
+            <button type="button" aria-pressed="true">What do we need to reorder?</button>
+            <button type="button" aria-pressed="false">How many desk lamps are left?</button>
+            <button type="button" aria-pressed="false">Remind me to order blue mugs</button>
+          </div>
+          <p>The answers here are scripted. To run the real thing, <a href="docs.html#agent">follow the guide</a>. It's about 30 lines of code.</p>
+        </div>
+        <div class="log">
+          <div class="log-top"><span>Shop helper</span><span class="state" id="state">Done</span></div>
+          <ol class="trace" id="trace" aria-live="polite">
+            <li><span>You</span><div>What do we need to reorder?</div></li>
+            <li><span>Claude</span><div>I need to see what is left first.</div></li>
+            <li class="tool"><span>check_stock</span><div class="tiles"><p>Blue mug<b>14</b></p><p class="hot">Notebook<b>0</b></p><p>Desk lamp<b>3</b></p></div></li>
+            <li class="tool"><span>save_note</span><div>Order notebooks</div></li>
+            <li class="answer"><span>Answer</span><div>Notebooks are sold out, so I added them to your to-do list. Desk lamps are getting low too, with 3 left.</div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="wide about" id="about">
+      <div class="text">
+        <h2>About</h2>
+        <p>I teach you how to build real applications, use AI to automate work, and turn ideas into products and businesses.</p>
+        <p>I also build for clients. If your business has a website or an app and there's a job in it you're tired of doing by hand, send me an email and describe it.</p>
+      </div>
+      <dl>
+        <div><dt>Email</dt><dd><a href="mailto:hello@appviour.com">hello@appviour.com</a></dd></div>
+        <div><dt>YouTube</dt><dd><a data-link="youtube" href="https://www.youtube.com/@buildnodeai">@buildnodeai</a></dd></div>
+        <div><dt>Instagram</dt><dd><a data-link="instagram" href="https://www.instagram.com/buildnodeai">@buildnodeai</a></dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wide">
+      <p>© <span id="year">2027</span> Buildnodeai</p>
+      <p>Made with plain HTML, CSS and JavaScript. No framework.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

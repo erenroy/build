@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Build an AI agent for your app | Buildnodeai</title>
+  <meta name="description" content="The written guide for the video: build an AI agent that searches, compares and adds to the cart inside an existing shop app.">
+  <meta name="theme-color" content="#131514">
+  <meta property="og:title" content="Build an AI agent for your app">
+  <meta property="og:description" content="The written guide for the video: build an AI agent that searches, compares and adds to the cart inside an existing shop app.">
+  <link rel="icon" type="image/png" href="logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body class="docs-page">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8ZM10 15V9l5.2 3L10 15Z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17" cy="7" r="1.2" fill="currentColor"/></symbol>
+    <symbol id="i-docs" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 3.5h8l4.5 4.5v12.5H6Z"/><path d="M14 3.5V8h4.5M9 12.5h6.5M9 16h4.5"/></g></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m7 10 5 5 5-5"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 5v14m-6-6 6 6 6-6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  </svg>
+
+  <header class="bar" id="bar">
+    <div class="wide">
+      <a class="brand" href="index.html"><img src="logo.png" alt="" width="46" height="46">Buildnodeai</a>
+      <nav id="menu" aria-label="Main">
+        <div class="drop">
+          <a href="index.html#documents" aria-current="page">Documents<span class="count-docs" data-total></span><svg><use href="#i-more"/></svg></a>
+          <!-- Filled from the DOCUMENTS list in script.js -->
+          <div class="sheet" data-sheet></div>
+        </div>
+        <a href="index.html#work">Our work</a>
+        <a href="index.html#agent">AI agents</a>
+        <a href="index.html#about">About</a>
+        <span class="mark" aria-hidden="true"></span>
+        <div class="menu-end">
+          <a class="btn main" data-link="youtube" href="https://www.youtube.com/@buildnodeai"><svg><use href="#i-youtube"/></svg>YouTube</a>
+          <a class="btn ig" data-link="instagram" href="https://www.instagram.com/buildnodeai"><svg><use href="#i-instagram"/></svg>Instagram</a>
+        </div>
+      </nav>
+      <div class="bar-end">
+        <a class="icon" data-link="instagram" href="https://www.instagram.com/buildnodeai" aria-label="Instagram"><svg><use href="#i-instagram"/></svg></a>
+        <a class="btn subscribe" data-link="youtube" href="https://www.youtube.com/@buildnodeai">Subscribe</a>
+        <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="docs-grid">
+    <aside>
+      <nav aria-label="On this page" id="toc">
+        <a href="#plan">What you will build</a>
+        <a href="#choose">1. Choose the automation</a>
+        <a href="#django">2. Set up Django</a>
+        <a href="#brain">3. Give it a brain</a>
+        <a href="#api">4. Open up your app</a>
+        <a href="#act">5. Let it act</a>
+        <a href="#test">6. Test it</a>
+        <a href="#next">Before you sell it</a>
+      </nav>
+    </aside>
+    <article id="top">
+      <p class="back"><a href="index.html#documents">All documents</a></p>
+      <h1>Build an AI agent for your app</h1>
+      <p class="lead">The written guide for the video. You will add an agent to an existing shop, so people can say what they want and it finds the product and puts it in their cart.</p>
+      <a class="watch" href="https://www.youtube.com/watch?v=Ga6C_y2FSvo" target="_blank" rel="noopener">
+        <span class="frame"><img src="https://i.ytimg.com/vi/Ga6C_y2FSvo/mqdefault.jpg" alt="" width="320" height="180"></span>
+        <span><b>I Built an AI Agent With Claude — And Sold It for $3,000</b>6 min 29 s on YouTube</span>
+      </a>
+
+      <section id="plan">
+        <h2>What you will build</h2>
+        <p>A chatbot answers questions. An agent does things. This one has three parts:</p>
+        <ul>
+          <li><b>A chat page</b> where the user types what they want.</li>
+          <li><b>A language model</b> that understands the request and picks the next action.</li>
+          <li><b>An API to your app</b> that lets it search products and change the cart.</li>
+        </ul>
+        <p>You need Python, a Claude account and an app or shop you can edit. Claude writes most of the code. Knowing some Python helps you follow what it does.</p>
+      </section>
+
+      <section id="choose">
+        <h2>1. Choose the automation</h2>
+        <a class="at" href="https://www.youtube.com/watch?v=Ga6C_y2FSvo&amp;t=58s" target="_blank" rel="noopener">Watch from 0:58</a>
+        <p>Pick one job that people repeat every day. In the video it is shopping: search, compare, add to cart. Then pick the tool that fits. n8n and Zapier are quick for joining services together. For an agent that lives inside your own app, the video uses Django.</p>
+      </section>
+
+      <section id="django">
+        <h2>2. Set up Django</h2>
+        <a class="at" href="https://www.youtube.com/watch?v=Ga6C_y2FSvo&amp;t=80s" target="_blank" rel="noopener">Watch from 1:20</a>
+        <p>Let Claude create the project. The prompts in this guide are a starting point, so change the names to match your app.</p>
+        <div class="code" data-lang="text"><div class="editor-top"><span>Prompt for Claude</span><button type="button" class="copy">Copy</button></div><pre tabindex="0"><code>Create a new Django project called "agent" with one app called "assistant".
+
+- Set up templates and static files.
+- Make a simple home page with a chat box and a message list.
+- Load secret keys from a .env file, and add .env to .gitignore.
+- Tell me the exact commands to install and run it.
+
+Explain each file in one sentence, so I understand what you made.</code></pre></div>
+        <p>Run the project and check that the home page opens before you go on.</p>
+      </section>
+
+      <section id="brain">
+        <h2>3. Give it a brain</h2>
+        <a class="at" href="https://www.youtube.com/watch?v=Ga6C_y2FSvo&amp;t=100s" target="_blank" rel="noopener">Watch from 1:40</a>
+        <p>The video uses OpenAI for the model that runs inside the app. Create an API key in your OpenAI account and add it to your environment file.</p>
+        <div class="code" data-lang="sh"><div class="editor-top"><span>.env</span><button type="button" class="copy">Copy</button></div><pre tabindex="0"><code>OPENAI_API_KEY=paste-your-key-here</code></pre></div>
+        <div class="code" data-lang="text"><div class="editor-top"><span>Prompt for Claude</span><button type="button" class="copy">Copy</button></div><pre tabindex="0"><code>Connect the chat box to a language model.
+
+- Read OPENAI_API_KEY from the .env file.
+- Send the user's message and show the reply on the page.
+- Keep the key on the server. It must never reach the browser.
+- Show a friendly message if the request fails.</code></pre></div>
+        <p>Never publish the key. Anyone who has it can spend your money.</p>
+        <p>You can talk to it now, but it is still only a chatbot. It knows nothing about your products.</p>
+      </section>
+
+      <section id="api">
+        <h2>4. Open up your app</h2>
+        <a class="at" href="https://www.youtube.com/watch?v=Ga6C_y2FSvo&amp;t=130s" target="_blank" rel="noopener">Watch from 2:10</a>
+        <p>The agent needs a safe way in. Add an API to your shop that shares product data and accepts a few actions.</p>
+        <div class="code" data-lang="text"><div class="editor-top"><span>Prompt for Claude</span><button type="button" class="copy">Copy</button></div><pre tabindex="0"><code>My shop needs an API that the agent can use.
+
+- List products, with filters for category, price and specs.
+- Read the signed-in user's cart.
+- Add a product to the signed-in user's cart.
+
+Look at my existing models first and follow their names. Do not change how the shop works today.</code></pre></div>
+      </section>
+
+      <section id="act">
+        <h2>5. Let it act</h2>
+        <a class="at" href="https://www.youtube.com/watch?v=Ga6C_y2FSvo&amp;t=184s" target="_blank" rel="noopener">Watch from 3:04</a>
+        <p>Save the address of your API in the Django project.</p>
+        <div class="code" data-lang="sh"><div class="editor-top"><span>settings.py</span><button type="button" class="copy">Copy</button></div><pre tabindex="0"><code>APP_PRODUCT_API = "https://your-shop.example/api/"</code></pre></div>
+        <p>Then connect the two.</p>
+        <div class="code" data-lang="text"><div class="editor-top"><span>Prompt for Claude</span><button type="button" class="copy">Copy</button></div><pre tabindex="0"><code>Turn the chatbot into an agent that can use my shop.
+
+- The API address is in settings.py as APP_PRODUCT_API.
+- Add the views and URLs the chat needs to call it.
+- Give the model these tools: search products, read my cart, add to cart.
+- Run every request as the signed-in user. A user can only see and change their own cart, purchases and billing details.
+- If a request is unclear, ask a question instead of guessing.</code></pre></div>
+        <p>The rule about the signed-in user matters most. Without it, one customer could read another customer's orders.</p>
+      </section>
+
+      <section id="test">
+        <h2>6. Test it</h2>
+        <a class="at" href="https://www.youtube.com/watch?v=Ga6C_y2FSvo&amp;t=233s" target="_blank" rel="noopener">Watch from 3:53</a>
+        <p>Sign in to your shop and try the two messages from the video, one after the other.</p>
+        <div class="code" data-lang="text"><div class="editor-top"><span>Message 1</span><button type="button" class="copy">Copy</button></div><pre tabindex="0"><code>Show me the cheapest laptops available with M4 chips</code></pre></div>
+        <div class="code" data-lang="text"><div class="editor-top"><span>Message 2</span><button type="button" class="copy">Copy</button></div><pre tabindex="0"><code>Add the second one to my cart</code></pre></div>
+        <p>Then try to break it:</p>
+        <ul>
+          <li>Ask for a product you do not sell. It should say so.</li>
+          <li>Ask to see another customer's cart. It should refuse.</li>
+          <li>Ask for something vague, like “a good one”. It should ask a question back.</li>
+        </ul>
+      </section>
+
+      <section id="next">
+        <h2>Before you sell it</h2>
+        <a class="at" href="https://www.youtube.com/watch?v=Ga6C_y2FSvo&amp;t=301s" target="_blank" rel="noopener">Watch from 5:01</a>
+        <p>A basic version took about 70 to 80 hours. One that is ready for real customers takes weeks, so plan and price for that.</p>
+        <p>Good first clients already have a website or app and a task they are tired of doing by hand. Show them a working demo of that one task.</p>
+        <p>New to agents? Start with the smaller <a href="docs.html#agent">first AI agent guide</a>.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <div class="wide">
+      <p>© <span id="year">2027</span> Buildnodeai</p>
+      <p>Made with plain HTML, CSS and JavaScript. No framework.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

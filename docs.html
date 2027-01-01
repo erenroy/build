@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Docs | Buildnodeai</title>
+  <meta name="description" content="Step by step guides from Buildnodeai: set up your computer, make your first page and build your first AI agent.">
+  <meta name="theme-color" content="#131514">
+  <meta property="og:title" content="Docs | Buildnodeai">
+  <meta property="og:description" content="Step by step guides from Buildnodeai: set up your computer, make your first page and build your first AI agent.">
+  <link rel="icon" type="image/png" href="logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body class="docs-page">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8ZM10 15V9l5.2 3L10 15Z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17" cy="7" r="1.2" fill="currentColor"/></symbol>
+    <symbol id="i-docs" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 3.5h8l4.5 4.5v12.5H6Z"/><path d="M14 3.5V8h4.5M9 12.5h6.5M9 16h4.5"/></g></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m7 10 5 5 5-5"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 5v14m-6-6 6 6 6-6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  </svg>
+
+  <header class="bar" id="bar">
+    <div class="wide">
+      <a class="brand" href="index.html"><img src="logo.png" alt="" width="46" height="46">Buildnodeai</a>
+      <nav id="menu" aria-label="Main">
+        <div class="drop">
+          <a href="index.html#documents" aria-current="page">Documents<span class="count-docs" data-total></span><svg><use href="#i-more"/></svg></a>
+          <!-- Filled from the DOCUMENTS list in script.js -->
+          <div class="sheet" data-sheet></div>
+        </div>
+        <a href="index.html#work">Our work</a>
+        <a href="index.html#agent">AI agents</a>
+        <a href="index.html#about">About</a>
+        <span class="mark" aria-hidden="true"></span>
+        <div class="menu-end">
+          <a class="btn main" data-link="youtube" href="https://www.youtube.com/@buildnodeai"><svg><use href="#i-youtube"/></svg>YouTube</a>
+          <a class="btn ig" data-link="instagram" href="https://www.instagram.com/buildnodeai"><svg><use href="#i-instagram"/></svg>Instagram</a>
+        </div>
+      </nav>
+      <div class="bar-end">
+        <a class="icon" data-link="instagram" href="https://www.instagram.com/buildnodeai" aria-label="Instagram"><svg><use href="#i-instagram"/></svg></a>
+        <a class="btn subscribe" data-link="youtube" href="https://www.youtube.com/@buildnodeai">Subscribe</a>
+        <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap docs-grid">
+    <aside>
+      <nav aria-label="On this page" id="toc">
+        <a href="#projects">Projects</a>
+        <a href="#setup">Set up your computer</a>
+        <a href="#page">Your first page</a>
+        <a href="#agent">Your first AI agent</a>
+        <a href="#tool">Give it a second tool</a>
+        <a href="#safe">Before you share it</a>
+      </nav>
+    </aside>
+    <article id="top">
+      <h1>Docs</h1>
+      <p class="lead">Projects to build along with, and short guides for getting started.</p>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <p>Complete projects, each on its own page. The short guides for getting started are further down.</p>
+        <table class="docs-table slim">
+          <thead><tr><th>Document</th><th>Video</th><th><span class="hide">Open</span></th></tr></thead>
+          <tbody data-documents="projects"></tbody>
+        </table>
+      </section>
+
+      <section id="setup">
+        <h2>Set up your computer</h2>
+        <p>You need three free things. Install them in any order.</p>
+        <ul>
+          <li><b>A code editor.</b> <a href="https://code.visualstudio.com" target="_blank" rel="noopener">Visual Studio Code</a> is a good first choice.</li>
+          <li><b>Node.js.</b> Get the version marked LTS from <a href="https://nodejs.org" target="_blank" rel="noopener">nodejs.org</a>. It runs JavaScript outside the browser, which the AI agent needs.</li>
+          <li><b>A browser.</b> The one you are using now is fine.</li>
+        </ul>
+        <p>To check Node.js, open a terminal and run this. It should print a version number.</p>
+        <div class="code" data-lang="sh"><div class="editor-top"><span>Terminal</span><button type="button" class="copy">Copy</button></div><pre tabindex="0"><code>node --version</code></pre></div>
+      </section>
+
+      <section id="page">
+        <h2>Your first page</h2>
+        <p>Make an empty folder and add these three files to it. Then double-click <code>index.html</code> to open it in your browser. The area under the code runs the same code, so you can see what each file adds.</p>
+        <div class="steps" role="tablist" aria-label="Starter files">
+          <button type="button" role="tab" id="t-html" data-file="html" aria-controls="code"><b>index.html</b><span>The content</span></button>
+          <button type="button" role="tab" id="t-css" data-file="css" aria-controls="code"><b>style.css</b><span>The look</span></button>
+          <button type="button" role="tab" id="t-js" data-file="js" aria-controls="code"><b>script.js</b><span>The behaviour</span></button>
+        </div>
+        <div class="editor">
+          <div class="editor-top"><span id="file-name">index.html</span><button type="button" class="copy">Copy</button></div>
+          <pre id="code" role="tabpanel" tabindex="0"><code></code></pre>
+          <iframe id="result" title="Result of the starter files so far" sandbox="allow-scripts"></iframe>
+        </div>
+      </section>
+
+      <section id="agent">
+        <h2>Your first AI agent</h2>
+        <p>An agent is an AI model that can use tools you give it. You ask a question, the model decides which tool it needs, your code runs that tool, and the model answers with the result. Here we build the shop helper from the home page, which looks up what a small shop has left.</p>
+        <h3>1. Make the project</h3>
+        <p>Open a terminal in a new folder and install the two packages.</p>
+        <div class="code" data-lang="sh"><div class="editor-top"><span>Terminal</span><button type="button" class="copy">Copy</button></div><pre tabindex="0"><code>npm init -y
+npm install @anthropic-ai/sdk zod</code></pre></div>
+        <h3>2. Add your key</h3>
+        <p>Create an API key in the <a href="https://platform.claude.com" target="_blank" rel="noopener">Claude Console</a>. Using the API costs money, so add a small amount of credit to start. Save the key in a file called <code>.env</code> in the same folder.</p>
+        <div class="code" data-lang="sh"><div class="editor-top"><span>.env</span><button type="button" class="copy">Copy</button></div><pre tabindex="0"><code>ANTHROPIC_API_KEY=paste-your-key-here</code></pre></div>
+        <h3>3. Give it something to look up</h3>
+        <div class="code" data-lang="js"><div class="editor-top"><span>stock.json</span><button type="button" class="copy">Copy</button></div><pre tabindex="0"><code>{
+  "blue mug": 14,
+  "notebook": 0,
+  "desk lamp": 3
+}</code></pre></div>
+        <h3>4. Write the agent</h3>
+        <p>The tool has a name, a description and a <code>run</code> function. Claude reads the description to decide when to use it, so write it the way you would explain it to a person.</p>
+        <div class="code" data-lang="js"><div class="editor-top"><span>agent.mjs</span><button type="button" class="copy">Copy</button></div><pre tabindex="0"><code>import { readFile } from "node:fs/promises";
+import Anthropic from "@anthropic-ai/sdk";
+import { betaZodTool } from "@anthropic-ai/sdk/helpers/beta/zod";
+import { z } from "zod";
+
+const client = new Anthropic();
+
+const checkStock = betaZodTool({
+  name: "check_stock",
+  description: "Look up how many of each product are left in the shop.",
+  inputSchema: z.object({}),
+  run: async () =&gt; readFile("stock.json", "utf8"),
+});
+
+const question = process.argv[2] ?? "What do we need to reorder?";
+
+const answer = await client.beta.messages.toolRunner({
+  model: "claude-opus-5-6",
+  max_tokens: 16000,
+  system: "You help a small shop. Check the stock before you answer.",
+  tools: [checkStock],
+  messages: [{ role: "user", content: question }],
+});
+
+for (const block of answer.content) {
+  if (block.type === "text") console.log(block.text);
+}</code></pre></div>
+        <h3>5. Run it</h3>
+        <div class="code" data-lang="sh"><div class="editor-top"><span>Terminal</span><button type="button" class="copy">Copy</button></div><pre tabindex="0"><code>node --env-file=.env agent.mjs "What do we need to reorder?"</code></pre></div>
+        <p>It should tell you the notebooks have run out. Change the numbers in <code>stock.json</code>, run it again and the answer changes with them.</p>
+      </section>
+
+      <section id="tool">
+        <h2>Give it a second tool</h2>
+        <p>So far the agent can only read. This tool lets it write a note to a file. Add it under <code>checkStock</code>.</p>
+        <div class="code" data-lang="js"><div class="editor-top"><span>agent.mjs</span><button type="button" class="copy">Copy</button></div><pre tabindex="0"><code>const saveNote = betaZodTool({
+  name: "save_note",
+  description: "Save a short note to the to-do list.",
+  inputSchema: z.object({ text: z.string().describe("The note to save") }),
+  run: async ({ text }) =&gt; {
+    await appendFile("todo.txt", text + "\n");
+    return "Saved";
+  },
+});</code></pre></div>
+        <p>Two small changes finish it. Import <code>appendFile</code> at the top, and add the new tool to the list.</p>
+        <div class="code" data-lang="js"><div class="editor-top"><span>agent.mjs</span><button type="button" class="copy">Copy</button></div><pre tabindex="0"><code>import { appendFile, readFile } from "node:fs/promises";
+
+// further down, inside toolRunner
+tools: [checkStock, saveNote],</code></pre></div>
+        <p>Now ask it to “check the stock and note down what to order”, then open <code>todo.txt</code>.</p>
+      </section>
+
+      <section id="safe">
+        <h2>Before you share it</h2>
+        <ul>
+          <li><b>Keep the key out of the browser.</b> Anyone can read the code of a web page. Call the AI from a server or from your own computer.</li>
+          <li><b>Keep the key off GitHub.</b> Add a file called <code>.gitignore</code> with <code>.env</code> and <code>node_modules</code> in it before your first commit.</li>
+          <li><b>Set a spending limit.</b> Do it in the Console before other people use your agent.</li>
+          <li><b>Ask before anything permanent.</b> If a tool sends, pays or deletes, have a person confirm it first.</li>
+          <li><b>Check the answers.</b> Models can be wrong, so test with questions you already know the answer to.</li>
+        </ul>
+        <p>If a key ever leaks, delete it in the Console and make a new one.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <div class="wide">
+      <p>© <span id="year">2027</span> Buildnodeai</p>
+      <p>Made with plain HTML, CSS and JavaScript. No framework.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
